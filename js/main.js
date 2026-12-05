@@ -38,6 +38,43 @@ document.addEventListener('DOMContentLoaded', () => {
       el.classList.add('is-visible');
     });
   });
+
+  // 3. Smooth Hero Stat Number Count-Up (0 -> target on page load)
+  const statCounters = document.querySelectorAll('[data-count-to]');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  statCounters.forEach((el, index) => {
+    const target = parseInt(el.getAttribute('data-count-to') || '0', 10);
+    const suffix = el.getAttribute('data-suffix') || '';
+    if (Number.isNaN(target) || target <= 0) return;
+
+    if (reduceMotion) {
+      el.textContent = `${target}${suffix}`;
+      return;
+    }
+
+    el.style.fontVariantNumeric = 'tabular-nums';
+    el.textContent = `0${suffix}`;
+
+    const duration = target <= 2 ? 750 : 1400;
+    const startDelay = 180 + index * 120;
+
+    setTimeout(() => {
+      const startTime = performance.now();
+      const step = (now) => {
+        const progress = Math.min(1, (now - startTime) / duration);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const current = Math.round(eased * target);
+        el.textContent = `${current}${suffix}`;
+        if (progress < 1) {
+          requestAnimationFrame(step);
+        } else {
+          el.textContent = `${target}${suffix}`;
+        }
+      };
+      requestAnimationFrame(step);
+    }, startDelay);
+  });
 });
 
 
