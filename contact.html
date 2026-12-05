@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Sahil Kapoor | Shopify Developer</title>
+  <!-- Fonts: Instrument Serif / Playfair Display + Inter + Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body class="page-contact">
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header class="site-header">
+    <div class="container site-header_inner">
+      <a href="./index.html" class="site-header_logo">
+        <img src="./assets/logos/svgviewer-output1.svg" alt="SK Logo" class="site-header_logo-img" width="36" height="36" />
+        <span class="site-header_logo-text">SAHIL KAPOOR</span>
+      </a>
+
+      <nav class="site-header_nav" aria-label="Primary">
+        <a href="./index.html">Home</a>
+        <a href="./projects.html">Projects</a>
+        <a href="./about.html">About</a>
+        <a href="./contact.html" class="is-active">Contact</a>
+      </nav>
+
+      <div class="site-header_actions">
+        <a href="#contact-form" class="site-header_cta">
+          Let's talk
+        </a>
+        <button type="button" class="mobile-nav-toggle" id="js-mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="js-mobile-drawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" id="js-mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav-drawer__links" aria-label="Mobile navigation">
+      <a href="./index.html">Home</a>
+      <a href="./projects.html">Projects</a>
+      <a href="./about.html">About</a>
+      <a href="./contact.html" class="is-active">Contact</a>
+    </nav>
+    <a href="#contact-form" class="site-header_cta mobile-nav-drawer__cta">Let's talk</a>
+  </div>
+
+  <main>
+    <!-- ================= CONTACT SPLIT SECTION ================= -->
+    <section class="contact-page" id="contact-top">
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="contact-page__header" data-gsap-reveal>
+          <span class="projects-page__eyebrow">
+            <span class="projects-page__eyebrow-dot"></span>
+            GET IN TOUCH
+          </span>
+          <h1 class="contact-page__title">
+            Let's build your next <span class="projects-page__title-muted">Shopify store</span>
+          </h1>
+          <p class="contact-page__subtitle">
+            Looking for a custom Shopify 2.0 theme, a high-converting redesign, or Core Web Vitals speed optimization? Send your details below and I’ll reply within 24 hours.
+          </p>
+        </div>
+
+        <!-- Main Two-Column Panel -->
+        <div class="contact-panel" data-gsap-reveal>
+
+          <!-- LEFT SIDE: CLEAN INTERACTIVE THREE.JS 3D STAGE -->
+          <div class="contact-visual-col contact-visual-col--three" id="js-contact-tilt">
+            <!-- Full-bleed Interactive Three.js 3D Scene -->
+            <div class="contact-three-bg contact-three-bg--hero" id="js-contact-three" aria-hidden="true"></div>
+
+            <div class="contact-visual-topbar">
+              <span class="contact-status-pill">
+                <span class="contact-status-dot"></span>
+                Available for Projects
+              </span>
+            </div>
+          </div>
+
+          <!-- RIGHT SIDE: INTERACTIVE CONTACT FORM -->
+          <div class="contact-form-col" id="contact-form">
+            <div class="contact-form-head">
+              <h2 class="contact-form-title">Send a message</h2>
+              <p class="contact-form-subtitle">Tell me a bit about yourself and what you want to build.</p>
+            </div>
+
+            <!-- Optional Quick Scope Selector -->
+            <div class="contact-scope-wrap">
+              <span class="contact-field-label">Project Focus</span>
+              <div class="contact-scope-pills" id="js-contact-scopes" role="group" aria-label="Select project focus">
+                <button type="button" class="contact-scope-pill is-active" data-scope="Custom Shopify Theme">Custom Theme</button>
+                <button type="button" class="contact-scope-pill" data-scope="Store Redesign">Store Redesign</button>
+                <button type="button" class="contact-scope-pill" data-scope="Speed & CRO">Speed &amp; CRO</button>
+                <button type="button" class="contact-scope-pill" data-scope="Custom Section / Fix">Custom Feature</button>
+              </div>
+            </div>
+
+            <form
+              class="contact-form"
+              id="js-contact-form"
+              action="https://formsubmit.co/kapoorsahil787@gmail.com"
+              method="POST"
+              novalidate
+            >
+              <input type="hidden" name="scope" id="js-scope-input" value="Custom Shopify Theme" />
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_template" value="table" />
+
+              <!-- Name -->
+              <div class="contact-field">
+                <label for="contact-name" class="contact-field-label">
+                  Full Name <span aria-hidden="true">*</span>
+                </label>
+                <div class="contact-input-wrap">
+                  <svg class="contact-input-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="John Doe"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+                <span class="contact-field-error" id="err-name"></span>
+              </div>
+
+              <!-- Email -->
+              <div class="contact-field">
+                <label for="contact-email" class="contact-field-label">
+                  Email Address <span aria-hidden="true">*</span>
+                </label>
+                <div class="contact-input-wrap">
+                  <svg class="contact-input-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    placeholder="you@brand.com"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+                <span class="contact-field-error" id="err-email"></span>
+              </div>
+
+              <!-- Phone & Country Row -->
+              <div class="contact-field-row">
+                <!-- Country -->
+                <div class="contact-field">
+                  <label for="contact-country" class="contact-field-label">
+                    Country <span aria-hidden="true">*</span>
+                  </label>
+                  <div class="contact-input-wrap contact-select-wrap">
+                    <svg class="contact-input-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    <select id="contact-country" name="country" required>
+                      <option value="" disabled selected>Select country</option>
+                      <option value="India" data-dial="+91">India (+91)</option>
+                      <option value="United States" data-dial="+1">United States (+1)</option>
+                      <option value="United Kingdom" data-dial="+44">United Kingdom (+44)</option>
+                      <option value="Canada" data-dial="+1">Canada (+1)</option>
+                      <option value="Australia" data-dial="+61">Australia (+61)</option>
+                      <option value="United Arab Emirates" data-dial="+971">United Arab Emirates (+971)</option>
+                      <option value="Germany" data-dial="+49">Germany (+49)</option>
+                      <option value="France" data-dial="+33">France (+33)</option>
+                      <option value="Singapore" data-dial="+65">Singapore (+65)</option>
+                      <option value="Netherlands" data-dial="+31">Netherlands (+31)</option>
+                      <option value="Italy" data-dial="+39">Italy (+39)</option>
+                      <option value="Other" data-dial="+">Other Country</option>
+                    </select>
+                    <svg class="contact-select-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                  </div>
+                  <span class="contact-field-error" id="err-country"></span>
+                </div>
+
+                <!-- Phone -->
+                <div class="contact-field">
+                  <label for="contact-phone" class="contact-field-label">
+                    Phone Number <span aria-hidden="true">*</span>
+                  </label>
+                  <div class="contact-input-wrap">
+                    <svg class="contact-input-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <input
+                      type="tel"
+                      id="contact-phone"
+                      name="phone"
+                      placeholder="+1 (555) 234-5678"
+                      autocomplete="tel"
+                      required
+                    />
+                  </div>
+                  <span class="contact-field-error" id="err-phone"></span>
+                </div>
+              </div>
+
+              <!-- Optional Store URL / Project Message -->
+              <div class="contact-field">
+                <label for="contact-message" class="contact-field-label">
+                  Store URL / Project Brief <span class="contact-optional">(Optional)</span>
+                </label>
+                <div class="contact-input-wrap contact-textarea-wrap">
+                  <textarea
+                    id="contact-message"
+                    name="message"
+                    rows="4"
+                    placeholder="Share your Shopify store link, goals, or timeline..."
+                  ></textarea>
+                </div>
+              </div>
+
+              <!-- Contact Submit Button -->
+              <div class="contact-submit-row">
+                <button type="submit" class="contact-submit-btn" id="js-contact-submit">
+                  <span class="contact-submit-btn__text">Contact</span>
+                  <img src="./assets/logos/down_left_arrow.svg" alt="" width="18" height="18" />
+                </button>
+                <div class="contact-feedback" id="js-contact-feedback" role="status" aria-live="polite" hidden></div>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer__card-wrapper">
+
+        <div class="footer__top-wrapper">
+          <div class="footer__left">
+            <div class="footer__logo">
+              <a href="./index.html" class="footer__logo-link">
+                <img src="./assets/logos/svgviewer-output1.svg" alt="Sahil Kapoor Logo" width="36" height="38" class="footer__logo-img">
+                <span class="footer__logo-text">SAHIL KAPOOR</span>
+              </a>
+            </div>
+            <div class="footer__text">
+              <p>Building clean, modern, and conversion-focused digital experiences that help brands stand out and grow.</p>
+              <span class="footer__availability">
+                <span class="footer__availability-dot"></span>
+                Available for Shopify projects
+              </span>
+              <div>
+                <a href="./projects.html" class="footer__cta-pill">View live work →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer__socials-column">
+            <strong class="footer__col-title">Connect</strong>
+            <div class="footer__socials-grid">
+              <a href="https://instagram.com" target="_blank" rel="noopener" class="footer__social-card" aria-label="Instagram">
+                <svg class="social-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                <span>Instagram</span>
+              </a>
+              <a href="https://facebook.com" target="_blank" rel="noopener" class="footer__social-card" aria-label="Facebook">
+                <svg class="social-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3.8l.2-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                <span>Facebook</span>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener" class="footer__social-card" aria-label="LinkedIn">
+                <svg class="social-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://upwork.com" target="_blank" rel="noopener" class="footer__social-card" aria-label="Upwork">
+                <svg class="social-svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/></svg>
+                <span>Upwork</span>
+              </a>
+              <a href="mailto:kapoorsahil787@gmail.com" class="footer__social-card footer__social-card--email" aria-label="Email">
+                <svg class="social-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer__right">
+            <nav class="footer__pages-menu" aria-label="Footer">
+              <strong>Pages</strong>
+              <ul class="footer__menu">
+                <li class="footer__menu-item"><a href="./index.html" class="footer__menu-link">Home</a></li>
+                <li class="footer__menu-item"><a href="./about.html" class="footer__menu-link">About</a></li>
+                <li class="footer__menu-item"><a href="./index.html#process" class="footer__menu-link">Process</a></li>
+                <li class="footer__menu-item"><a href="./projects.html" class="footer__menu-link">Projects</a></li>
+                <li class="footer__menu-item"><a href="./index.html#faq" class="footer__menu-link">FAQs</a></li>
+                <li class="footer__menu-item"><a href="./contact.html" class="footer__menu-link">Contact</a></li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+
+        <div class="footer__bottom-wrapper">
+          <p class="footer__copyright">© 2026 Sahil Kapoor. All rights reserved.</p>
+          <div class="footer__bottom-right">
+            <p class="footer__credit">Designed &amp; built by Sahil Kapoor.</p>
+            <button type="button" class="footer__back-to-top" id="js-back-to-top" aria-label="Back to top">
+              Back to top
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP + ScrollTrigger + Lenis + Three.js + Main JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sahil Kapoor — Shopify Developer</title>
+    <!-- Fonts: Instrument Serif / Playfair Display + Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Google Fonts: Poppins (UI/Body) + Playfair Display (Editorial Serif Heading) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Locomotive Scroll v5 CSS -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/locomotive-scroll@5.0.0-beta.11/bundled/locomotive-scroll.css">
+    <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+
+    <!-- ================= HEADER / NAVBAR ================= -->
+    <header class="site-header">
+        <div class="container site-header_inner">
+            <a href="./index.html" class="site-header_logo">
+                <img src="./assets/logos/svgviewer-output1.svg" alt="SK Logo" class="site-header_logo-img" width="36"
+                    height="36" />
+                <span class="site-header_logo-text">SAHIL KAPOOR</span>
+            </a>
+
+            <nav class="site-header_nav">
+                <a href="./index.html">Home</a>
+                <a href="./projects.html">Projects</a>
+                <a href="./about.html" class="is-active">About</a>
+                <a href="./contact.html">Contact</a>
+            </nav>
+
+            <div class="site-header_actions">
+                <a href="./contact.html" class="site-header_cta">
+                    Let's talk
+                </a>
+                <button type="button" class="mobile-nav-toggle" id="js-mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="js-mobile-drawer">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="js-mobile-drawer" aria-hidden="true">
+        <nav class="mobile-nav-drawer__links" aria-label="Mobile navigation">
+            <a href="./index.html">Home</a>
+            <a href="./projects.html">Projects</a>
+            <a href="./about.html" class="is-active">About</a>
+            <a href="./contact.html">Contact</a>
+        </nav>
+        <a href="./contact.html" class="site-header_cta mobile-nav-drawer__cta">Let's talk</a>
+    </div>
+
+    <main>
+        <!-- ================= UNIQUE INTERACTIVE ABOUT HERO ================= -->
+        <section class="about-section" id="about-top">
+            <div class="container">
+
+                <!-- TOP SPLIT GRID: EDITORIAL STORY (LEFT) + INTERACTIVE BLUEPRINT PORTRAIT (RIGHT) -->
+                <div class="about-hero-grid">
+
+                    <!-- LEFT COLUMN: Narrative, Perspective Tabs & Live Signature -->
+                    <div class="about-narrative">
+                        <div class="about-badge-row">
+                            <span class="about-pill">
+                                <span class="about-pill-dot"></span>
+                                About me
+                            </span>
+
+                        </div>
+
+                        <h1 class="about-heading">
+                            I architect Shopify stores
+                            <span class="about-heading-muted">engineered to perform.</span>
+                        </h1>
+
+                        <p class="about-lead">
+                            I’m <strong>Sahil Kapoor</strong>, a Shopify Developer and Theme Architecture Specialist
+                            focused on turning complex e-commerce ideas into fast, conversion-driven flagships.
+                        </p>
+
+                        <!-- Interactive Perspective Switcher (Unique Interactive Twist) -->
+                        <div class="about-lens-tabs" role="tablist" aria-label="My approach">
+                            <button type="button" class="lens-tab is-active" data-lens="all">Overview</button>
+                            <button type="button" class="lens-tab" data-lens="engineering">⚡ Clean Liquid</button>
+                            <button type="button" class="lens-tab" data-lens="ux">🎨 Editorial UX</button>
+                            <button type="button" class="lens-tab" data-lens="cro">📈 Speed &amp; CRO</button>
+                        </div>
+
+                        <div class="about-story-box" id="js-about-story">
+                            <p data-story="p1">
+                                I build and customize Shopify 2.0 storefronts with a relentless focus on modular Liquid
+                                architecture, responsive UI, Core Web Vitals, and frictionless customer journeys.
+                            </p>
+                            <p data-story="p2">
+                                Whether it’s engineering customer-tag VIP pricing for <em>Fenvio</em>, crafting luxury
+                                jewelry selectors for <em>Étoile Milano</em>, or pushing speed scores from 52 to 91+ for
+                                <em>Sports By Sager</em> — I bridge technical precision with commercial design.
+                            </p>
+                        </div>
+
+                       <!-- Signature + Quick Action Row -->
+            <div class="about-signoff">
+              <div class="about-signature-wrap">
+                <!-- Sahil Kapoor — Authentic Hand-Signed Autograph SVG -->
+                <svg class="about-signature-svg" viewBox="0 0 380 115" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sahil Kapoor signature">
+                  <defs>
+                    <!-- Smooth Left-to-Right Pen Reveal Mask -->
+                    <clipPath id="sahilSignatureReveal" clipPathUnits="userSpaceOnUse">
+                      <rect class="sig-reveal-rect" x="0" y="0" width="380" height="115" />
+                    </clipPath>
+                  </defs>
+
+                  <!-- Angled slightly upward like a real hand signature -->
+                  <g transform="rotate(-4 170 55)">
+                    <!-- Main Calligraphic Signature Text -->
+                    <g clip-path="url(#sahilSignatureReveal)">
+                      <text x="14" y="68" class="sig-autograph-text">Sahil Kapoor</text>
+                    </g>
+
+                    <!-- Realistic Fountain-Pen Flourish & Loop Underline -->
+                    <path
+                      class="sig-swash-line"
+                      d="M 18 79 C 95 66, 225 64, 318 71 C 340 73, 332 82, 290 83 C 215 85, 130 88, 72 95"
+                      fill="none"
+                    />
+
+                    <!-- Final Pen-Lift Ink Dot -->
+                    <circle class="sig-ink-dot" cx="332" cy="63" r="2.2" />
+                  </g>
+                </svg>
+                <span class="about-signature-caption">Sahil Kapoor · Shopify Specialist</span>
+              </div>
+
+              <a href="./index.html#work" class="about-explore-btn">
+                <span>Explore Live Stores</span>
+                <span class="btn-arrow">↗</span>
+              </a>
+            </div>
+                    </div>
+
+                    <!-- RIGHT COLUMN: Interactive "Architect Dossier" Portrait Card -->
+                    <div class="about-portrait-stage">
+                        <div class="about-me">
+                            <img src="./assets/images/AboutMe.png">
+                        </div>
+
+                    </div>
+
+
+                </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer__card-wrapper">
+
+                <div class="footer__top-wrapper">
+                    <div class="footer__left">
+                        <div class="footer__logo">
+                            <a href="./index.html" class="footer__logo-link">
+                                <img src="./assets/logos/svgviewer-output1.svg" alt="Sahil Kapoor Logo" width="36"
+                                    height="38" class="footer__logo-img">
+                                <span class="footer__logo-text">SAHIL KAPOOR</span>
+                            </a>
+                        </div>
+                        <div class="footer__text">
+                            <p>Building clean, modern, and conversion-focused digital experiences that help brands stand
+                                out and grow.</p>
+                            <span class="footer__availability">
+                                <span class="footer__availability-dot"></span>
+                                Available for Shopify projects
+                            </span>
+                            <div>
+                                <a href="./contact.html" class="footer__cta-pill">Start a project →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DEDICATED SOCIAL HANDLES COLUMN WITH REAL SVGS -->
+                    <div class="footer__socials-column">
+                        <strong class="footer__col-title">Connect</strong>
+                        <div class="footer__socials-grid">
+
+                            <!-- Instagram -->
+                            <a href="https://instagram.com" target="_blank" rel="noopener" class="footer__social-card"
+                                aria-label="Instagram">
+                                <svg class="social-svg" viewBox="0 0 24 24" width="16" height="16" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                </svg>
+                                <span>Instagram</span>
+                            </a>
+
+                            <!-- Facebook -->
+                            <a href="https://facebook.com" target="_blank" rel="noopener" class="footer__social-card"
+                                aria-label="Facebook">
+                                <svg class="social-svg" viewBox="0 0 24 24" width="16" height="16" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3.8l.2-4h-4V7a1 1 0 0 1 1-1h3z">
+                                    </path>
+                                </svg>
+                                <span>Facebook</span>
+                            </a>
+
+                            <!-- LinkedIn -->
+                            <a href="https://linkedin.com" target="_blank" rel="noopener" class="footer__social-card"
+                                aria-label="LinkedIn">
+                                <svg class="social-svg" viewBox="0 0 24 24" width="16" height="16" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                    </path>
+                                    <rect x="2" y="9" width="4" height="12"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg>
+                                <span>LinkedIn</span>
+                            </a>
+
+                            <!-- Upwork -->
+                            <!-- Upwork (Standalone 'up' Monogram) -->
+                            <a href="https://upwork.com" target="_blank" rel="noopener" class="footer__social-card"
+                                aria-label="Upwork">
+                                <svg class="social-svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                    <path
+                                        d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z" />
+                                </svg>
+                                <span>Upwork</span>
+                            </a>
+
+                            <!-- Email -->
+                            <a href="mailto:kapoorsahil787@gmail.com" class="footer__social-card footer__social-card--email"
+                                aria-label="Email">
+                                <svg class="social-svg" viewBox="0 0 24 24" width="16" height="16" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                    </path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                                <span>Email</span>
+                            </a>
+
+                        </div>
+                    </div>
+
+                    <div class="footer__right">
+                        <nav class="footer__pages-menu" aria-label="Footer">
+                            <strong>Pages</strong>
+                            <ul class="footer__menu">
+                                <li class="footer__menu-item"><a href="./index.html" class="footer__menu-link">Home</a>
+                                </li>
+                                <li class="footer__menu-item"><a href="./about.html"
+                                        class="footer__menu-link">About</a></li>
+                                <li class="footer__menu-item"><a href="./index.html#process"
+                                        class="footer__menu-link">Process</a></li>
+                                <li class="footer__menu-item"><a href="./projects.html"
+                                        class="footer__menu-link">Projects</a></li>
+                                <li class="footer__menu-item"><a href="./index.html#faq"
+                                        class="footer__menu-link">FAQs</a></li>
+                                <li class="footer__menu-item"><a href="./contact.html"
+                                        class="footer__menu-link">Contact</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+
+                <div class="footer__bottom-wrapper">
+                    <p class="footer__copyright">© 2026 Sahil Kapoor. All rights reserved.</p>
+                    <div class="footer__bottom-right">
+                        <p class="footer__credit">Designed &amp; built by Sahil Kapoor.</p>
+                        <button type="button" class="footer__back-to-top" id="js-back-to-top" aria-label="Back to top">
+                            Back to top
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP + ScrollTrigger + Lenis + Three.js + Main JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

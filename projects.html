@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Sahil Kapoor | Shopify Developer</title>
+  <!-- Fonts: Instrument Serif / Playfair Display + Inter + Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body class="page-projects">
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header class="site-header">
+    <div class="container site-header_inner">
+      <a href="./index.html" class="site-header_logo">
+        <img src="./assets/logos/svgviewer-output1.svg" alt="SK Logo" class="site-header_logo-img" width="36" height="36" />
+        <span class="site-header_logo-text">SAHIL KAPOOR</span>
+      </a>
+
+      <nav class="site-header_nav" aria-label="Primary">
+        <a href="./index.html">Home</a>
+        <a href="./projects.html" class="is-active">Projects</a>
+        <a href="./about.html">About</a>
+        <a href="./contact.html">Contact</a>
+      </nav>
+
+      <div class="site-header_actions">
+        <a href="./contact.html" class="site-header_cta">
+          Let's talk
+        </a>
+        <button type="button" class="mobile-nav-toggle" id="js-mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="js-mobile-drawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" id="js-mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav-drawer__links" aria-label="Mobile navigation">
+      <a href="./index.html">Home</a>
+      <a href="./projects.html" class="is-active">Projects</a>
+      <a href="./about.html">About</a>
+      <a href="./contact.html">Contact</a>
+    </nav>
+    <a href="./contact.html" class="site-header_cta mobile-nav-drawer__cta">Let's talk</a>
+  </div>
+
+  <main>
+    <!-- ================= INTERACTIVE PROJECTS / PRODUCT SHOWCASE ================= -->
+    <section class="projects-page" id="projects-page">
+      <div class="projects-page__inner">
+
+        <!-- Header + Interactive Filter Tabs -->
+        <header class="projects-page__header" data-gsap-reveal>
+          <span class="projects-page__eyebrow">
+            <span class="projects-page__eyebrow-dot"></span>
+            STOREFRONT ARCHIVE
+          </span>
+
+          <h1 class="projects-page__title">
+            Selected <span class="projects-page__title-muted">Shopify work</span>
+          </h1>
+
+          <p class="projects-page__subtitle">
+            Explore real client storefronts engineered from the ground up — switch tabs inside any card to inspect live architecture, conversion features, and performance outcomes, or open the interactive preview.
+          </p>
+
+          <!-- Category Filter Tabs (Same tabbing flow as Home + Live Counts) -->
+          <div class="projects-page__filters" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="projects-page__filter projects-page__filter--active" data-projects-filter="all" aria-pressed="true">
+              All Projects <span>6</span>
+            </button>
+            <button type="button" class="projects-page__filter" data-projects-filter="theme" aria-pressed="false">
+              Custom Theme <span>3</span>
+            </button>
+            <button type="button" class="projects-page__filter" data-projects-filter="redesign" aria-pressed="false">
+              Store Redesign <span>2</span>
+            </button>
+            <button type="button" class="projects-page__filter" data-projects-filter="cro" aria-pressed="false">
+              Performance &amp; CRO <span>1</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Interactive Project Cards Grid -->
+        <div class="projects-page__grid" id="js-projects-grid">
+
+          <!-- ========== CARD 1: ÉTOILE MILANO ========== -->
+          <article class="projects-page__card" data-projects-category="theme" data-project-id="etoile">
+            <div class="projects-page__visual projects-page__visual--etoile js-open-project" role="button" tabindex="0" aria-label="Inspect Étoile Milano storefront preview">
+              <div class="projects-page__browser-bar">
+                <span class="projects-page__browser-dots"><i></i><i></i><i></i></span>
+                <span class="projects-page__browser-url">etoilemilano.com</span>
+                <span class="projects-page__year">2026</span>
+              </div>
+
+              <div class="projects-page__preview">
+                <img src="./assets/images/EtoileMilano.png" alt="Étoile Milano storefront preview showing The Jewelry Revolution hero and gemstone rings" loading="eager" />
+                <div class="projects-page__preview-overlay">
+                  <span class="projects-page__inspect-pill">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                    Inspect Storefront
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="projects-page__body">
+              <div class="projects-page__meta">
+                <span class="projects-page__category">Custom Theme</span>
+                <span class="projects-page__client-type">Luxury Jewelry · Milan</span>
+              </div>
+
+              <div class="projects-page__title-row">
+                <div class="projects-page__text">
+                  <h2 class="projects-page__project-title">Étoile Milano</h2>
+                  <p class="projects-page__description">
+                    A bespoke Shopify storefront for lab-grown gemstones and VVS moissanite jewelry — pairing a tri-panel editorial hero with intuitive stone, carat, and ring-size selectors.
+                  </p>
+                </div>
+                <button type="button" class="projects-page__action js-open-project" aria-label="Open Étoile Milano case study">
+                  <img src="./assets/logos/down_left_arrow.svg" alt="" width="18" height="18" />
+                </button>
+              </div>
+
+              <!-- Interactive Per-Card Detail Tabs -->
+              <div class="projects-page__card-tabs" role="tablist" aria-label="Étoile Milano details">
+                <button type="button" class="card-tab is-active" data-card-tab="overview">Overview</button>
+                <button type="button" class="card-tab" data-card-tab="features">Site Features</button>
+                <button type="button" class="card-tab" data-card-tab="impact">Deliverables</button>
+              </div>
+
+              <div class="projects-page__card-panels">
+                <div class="card-tab-panel is-active" data-card-panel="overview">
+                  <div class="card-detail-grid">
+                    <div class="card-detail-stat">
+                      <strong>VVS &amp; Lab-Grown</strong>
+                      <span>Multi-attribute catalog</span>
+                    </div>
+                    <div class="card-detail-stat">
+                      <strong>3-Panel Hero</strong>
+                      <span>Editorial lookbook layout</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-tab-panel" data-card-panel="features">
+                  <ul class="card-detail-list">
+                    <li>Custom gemstone cut, carat weight &amp; ring-size variant matrix</li>
+                    <li>Announcement bar promo countdown &amp; quick-add drawer</li>
+                    <li>Luxury velvet product staging with responsive mobile swipe</li>
+                  </ul>
+                </div>
+                <div class="card-tab-panel" data-card-panel="impact">
+                  <ul class="card-detail-list">
+                    <li>Modular Shopify 2.0 sections editable without code</li>
+                    <li>Zero-reload variant price &amp; SKU switching in vanilla JS</li>
+                    <li>Refined serif + clean sans typography system</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="projects-page__tags">
+                <span>Shopify Liquid</span>
+                <span>Custom Sections</span>
+                <span>Variant Matrix JS</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- ========== CARD 2: FENVIO ========== -->
+          <article class="projects-page__card" data-projects-category="redesign" data-project-id="fenvio">
+            <div class="projects-page__visual projects-page__visual--fenvio js-open-project" role="button" tabindex="0" aria-label="Inspect FENVIO storefront preview">
+              <div class="projects-page__browser-bar">
+                <span class="projects-page__browser-dots"><i></i><i></i><i></i></span>
+                <span class="projects-page__browser-url">fenvio.com</span>
+                <span class="projects-page__year">2026</span>
+              </div>
+
+              <div class="projects-page__preview">
+                <img src="./assets/images/FenvioStore.png" alt="FENVIO VIP Member Access storefront redesign preview" loading="eager" />
+                <div class="projects-page__preview-overlay">
+                  <span class="projects-page__inspect-pill">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                    Inspect Storefront
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="projects-page__body">
+              <div class="projects-page__meta">
+                <span class="projects-page__category">Store Redesign</span>
+                <span class="projects-page__client-type">Beauty &amp; VIP Membership</span>
+              </div>
+
+              <div class="projects-page__title-row">
+                <div class="projects-page__text">
+                  <h2 class="projects-page__project-title">FENVIO</h2>
+                  <p class="projects-page__description">
+                    Complete VIP-gated storefront redesign featuring custom customer-tag pricing logic that dynamically switches between VIP Member credits (~80% off) and Non-VIP retail bundles.
+                  </p>
+                </div>
+                <button type="button" class="projects-page__action js-open-project" aria-label="Open FENVIO case study">
+                  <img src="./assets/logos/down_left_arrow.svg" alt="" width="18" height="18" />
+                </button>
+              </div>
+
+              <div class="projects-page__card-tabs" role="tablist" aria-label="FENVIO details">
+                <button type="button" class="card-tab is-active" data-card-tab="overview">Overview</button>
+                <button type="button" class="card-tab" data-card-tab="features">Site Features</button>
+                <button type="button" class="card-tab" data-card-tab="impact">Deliverables</button>
+              </div>
+
+              <div class="projects-page__card-panels">
+                <div class="card-tab-panel is-active" data-card-panel="overview">
+                  <div class="card-detail-grid">
+                    <div class="card-detail-stat">
+                      <strong>~80% VIP Savings</strong>
+                      <span>Tag-driven dynamic pricing</span>
+                    </div>
+                    <div class="card-detail-stat">
+                      <strong>Dual Portal UX</strong>
+                      <span>Member login &amp; signup flow</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-tab-panel" data-card-panel="features">
+                  <ul class="card-detail-list">
+                    <li>Customer-tag Liquid engine across collections, PDPs &amp; cart</li>
+                    <li>Monthly member credit tracking &amp; VIP Store login gateway</li>
+                    <li>Custom AJAX slide cart with dynamic savings calculator</li>
+                  </ul>
+                </div>
+                <div class="card-tab-panel" data-card-panel="impact">
+                  <ul class="card-detail-list">
+                    <li>Eliminated duplicate product catalogs via single-SKU logic</li>
+                    <li>Gold &amp; obsidian luxury visual system aligned to VIP card</li>
+                    <li>Streamlined Become a VIP onboarding funnel</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="projects-page__tags">
+                <span>UI/UX Redesign</span>
+                <span>Customer-Tag Logic</span>
+                <span>AJAX Slide Cart</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- ========== CARD 3: AU BEAUTY BAZAAR ========== -->
+          <article class="projects-page__card" data-projects-category="theme" data-project-id="aubeauty">
+            <div class="projects-page__visual projects-page__visual--beauty js-open-project" role="button" tabindex="0" aria-label="Inspect AU Beauty Bazaar storefront preview">
+              <div class="projects-page__browser-bar">
+                <span class="projects-page__browser-dots"><i></i><i></i><i></i></span>
+                <span class="projects-page__browser-url">aubeautybazaar.com</span>
+                <span class="projects-page__year">2026</span>
+              </div>
+
+              <div class="projects-page__preview">
+                <img src="./assets/images/aubeauty-display.png" alt="AU Beauty Bazaar K-beauty Shopify storefront preview" loading="lazy" />
+                <div class="projects-page__preview-overlay">
+                  <span class="projects-page__inspect-pill">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                    Inspect Storefront
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="projects-page__body">
+              <div class="projects-page__meta">
+                <span class="projects-page__category">Custom Theme</span>
+                <span class="projects-page__client-type">K-Beauty · Australia</span>
+              </div>
+
+              <div class="projects-page__title-row">
+                <div class="projects-page__text">
+                  <h2 class="projects-page__project-title">AU Beauty Bazaar</h2>
+                  <p class="projects-page__description">
+                    An Australian Korean-skincare &amp; beauty marketplace featuring curated brands, K-Routine navigation, bundled sets, and predictive product search.
+                  </p>
+                </div>
+                <button type="button" class="projects-page__action js-open-project" aria-label="Open AU Beauty Bazaar case study">
+                  <img src="./assets/logos/down_left_arrow.svg" alt="" width="18" height="18" />
+                </button>
+              </div>
+
+              <div class="projects-page__card-tabs" role="tablist" aria-label="AU Beauty Bazaar details">
+                <button type="button" class="card-tab is-active" data-card-tab="overview">Overview</button>
+                <button type="button" class="card-tab" data-card-tab="features">Site Features</button>
+                <button type="button" class="card-tab" data-card-tab="impact">Deliverables</button>
+              </div>
+
+              <div class="projects-page__card-panels">
+                <div class="card-tab-panel is-active" data-card-panel="overview">
+                  <div class="card-detail-grid">
+                    <div class="card-detail-stat">
+                      <strong>K-Routine Hub</strong>
+                      <span>Multi-brand skincare discovery</span>
+                    </div>
+                    <div class="card-detail-stat">
+                      <strong>Bundled Sets</strong>
+                      <span>AOV-boosting routine builder</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-tab-panel" data-card-panel="features">
+                  <ul class="card-detail-list">
+                    <li>10-category mega navigation (Brands, Skincare, Makeup, Haircare, Wholesale)</li>
+                    <li>Editorial hero slider with clinical benefit callout badges</li>
+                    <li>Rewards, Gift Cards &amp; Wishlist integrations</li>
+                  </ul>
+                </div>
+                <div class="card-tab-panel" data-card-panel="impact">
+                  <ul class="card-detail-list">
+                    <li>Predictive live search for multi-brand SKU lookup</li>
+                    <li>Dedicated Bundled Sets CTA to raise average order value</li>
+                    <li>Clean clinical-editorial layout built on OS 2.0</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="projects-page__tags">
+                <span>Conversion UX</span>
+                <span>Bundle Upsells</span>
+                <span>App Integrations</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- ========== CARD 4: rePRIME ========== -->
+          <article class="projects-page__card" data-projects-category="theme" data-project-id="reprime">
+            <div class="projects-page__visual projects-page__visual--reprime js-open-project" role="button" tabindex="0" aria-label="Inspect rePrime storefront preview">
+              <div class="projects-page__browser-bar">
+                <span class="projects-page__browser-dots"><i></i><i></i><i></i></span>
+                <span class="projects-page__browser-url">reprime.com</span>
+                <span class="projects-page__year">2026</span>
+              </div>
+
+              <div class="projects-page__preview">
+                <img src="./assets/images/re.png" alt="rePrime Mega-Antioxidant product page with bundle tiers and 180-Day Guarantee" loading="lazy" />
+                <div class="projects-page__preview-overlay">
+                  <span class="projects-page__inspect-pill">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                    Inspect Storefront
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="projects-page__body">
+              <div class="projects-page__meta">
+                <span class="projects-page__category">Custom Theme</span>
+                <span class="projects-page__client-type">Health &amp; Supplements</span>
+              </div>
+
+              <div class="projects-page__title-row">
+                <div class="projects-page__text">
+                  <h2 class="projects-page__project-title">rePrime</h2>
+                  <p class="projects-page__description">
+                    A high-converting supplement flagship built around a custom Mega-Antioxidant PDP featuring tiered bundle savings (up to 77% off), 180-day guarantee framing, and social proof.
+                  </p>
+                </div>
+                <button type="button" class="projects-page__action js-open-project" aria-label="Open rePrime case study">
+                  <img src="./assets/logos/down_left_arrow.svg" alt="" width="18" height="18" />
+                </button>
+              </div>
+
+              <div class="projects-page__card-tabs" role="tablist" aria-label="rePrime details">
+                <button type="button" class="card-tab is-active" data-card-tab="overview">Overview</button>
+                <button type="button" class="card-tab" data-card-tab="features">Site Features</button>
+                <button type="button" class="card-tab" data-card-tab="impact">Deliverables</button>
+              </div>
+
+              <div class="projects-page__card-panels">
+                <div class="card-tab-panel is-active" data-card-panel="overview">
+                  <div class="card-detail-grid">
+                    <div class="card-detail-stat">
+                      <strong>4.9★ · 6,017+</strong>
+                      <span>Verified review social proof</span>
+                    </div>
+                    <div class="card-detail-stat">
+                      <strong>3-Tier Bundles</strong>
+                      <span>Save up to 77% selector</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-tab-panel" data-card-panel="features">
+                  <ul class="card-detail-list">
+                    <li>Interactive tier cards: Free Trial, Buy 2 Get 1 (Most Popular), Buy 3 Get 2 (Best Value)</li>
+                    <li>87% Sold urgency progress bar &amp; 6-icon benefit breakdown</li>
+                    <li>Supplement Facts modal &amp; 180-Day Guarantee media gallery</li>
+                  </ul>
+                </div>
+                <div class="card-tab-panel" data-card-panel="impact">
+                  <ul class="card-detail-list">
+                    <li>Direct-to-checkout bundle quantity &amp; subscription logic</li>
+                    <li>High-trust CRO PDP layout engineered for paid acquisition</li>
+                    <li>Mobile-sticky offer selector for thumb-friendly checkout</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="projects-page__tags">
+                <span>Subscription Flow</span>
+                <span>Tiered Bundles</span>
+                <span>CRO PDP</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- ========== CARD 5: SPORTS BY SAGER ========== -->
+          <article class="projects-page__card" data-projects-category="cro" data-project-id="sports">
+            <div class="projects-page__visual projects-page__visual--sports js-open-project" role="button" tabindex="0" aria-label="Inspect Sports by Sager storefront preview">
+              <div class="projects-page__browser-bar">
+                <span class="projects-page__browser-dots"><i></i><i></i><i></i></span>
+                <span class="projects-page__browser-url">sportsbysager.com</span>
+                <span class="projects-page__year">2026</span>
+              </div>
+
+              <div class="projects-page__preview">
+                <img src="./assets/images/SBSStore.png" alt="Sports by Sager Upgrade the Everyday storefront preview" loading="lazy" />
+                <div class="projects-page__preview-overlay">
+                  <span class="projects-page__inspect-pill">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                    Inspect Storefront
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="projects-page__body">
+              <div class="projects-page__meta">
+                <span class="projects-page__category">Performance &amp; CRO</span>
+                <span class="projects-page__client-type">Sports &amp; Outdoor Gear</span>
+              </div>
+
+              <div class="projects-page__title-row">
+                <div class="projects-page__text">
+                  <h2 class="projects-page__project-title">Sports by Sager</h2>
+                  <p class="projects-page__description">
+                    Storefront speed &amp; conversion engineering for a heritage outdoor retailer ("Trusted since 2002") — lifting PageSpeed from 68 to 80+ and sharpening search &amp; navigation.
+                  </p>
+                </div>
+                <button type="button" class="projects-page__action js-open-project" aria-label="Open Sports by Sager case study">
+                  <img src="./assets/logos/down_left_arrow.svg" alt="" width="18" height="18" />
+                </button>
+              </div>
+
+              <div class="projects-page__card-tabs" role="tablist" aria-label="Sports by Sager details">
+                <button type="button" class="card-tab is-active" data-card-tab="overview">Overview</button>
+                <button type="button" class="card-tab" data-card-tab="features">Site Features</button>
+                <button type="button" class="card-tab" data-card-tab="impact">Deliverables</button>
+              </div>
+
+              <div class="projects-page__card-panels">
+                <div class="card-tab-panel is-active" data-card-panel="overview">
+                  <div class="card-detail-grid">
+                    <div class="card-detail-stat">
+                      <strong>68 → 80+</strong>
+                      <span>Google PageSpeed score</span>
+                    </div>
+                    <div class="card-detail-stat">
+                      <strong>2-Day Shipping</strong>
+                      <span>Conversion banner &amp; search</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-tab-panel" data-card-panel="features">
+                  <ul class="card-detail-list">
+                    <li>Deferred render-blocking app scripts &amp; third-party pixels</li>
+                    <li>Refactored nested Liquid collection loops for faster TTFB</li>
+                    <li>Full-width product/brand search bar &amp; Outlet navigation</li>
+                  </ul>
+                </div>
+                <div class="card-tab-panel" data-card-panel="impact">
+                  <ul class="card-detail-list">
+                    <li>Improved LCP &amp; CLS Core Web Vitals on large apparel catalogs</li>
+                    <li>Preloaded above-the-fold hero imagery for instant paint</li>
+                    <li>Dual CTA hero hierarchy ("Explore Collection" / "Field-Tested")</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="projects-page__tags">
+                <span>Speed 68 → 80+</span>
+                <span>Core Web Vitals</span>
+                <span>Script Deferral</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- ========== CARD 6: HEATERS VINTAGE ========== -->
+          <article class="projects-page__card" data-projects-category="redesign" data-project-id="heaters">
+            <div class="projects-page__visual projects-page__visual--heaters js-open-project" role="button" tabindex="0" aria-label="Inspect Heaters Vintage storefront preview">
+              <div class="projects-page__browser-bar">
+                <span class="projects-page__browser-dots"><i></i><i></i><i></i></span>
+                <span class="projects-page__browser-url">heatersvintage.com</span>
+                <span class="projects-page__year">2026</span>
+              </div>
+
+              <div class="projects-page__preview">
+                <img src="./assets/images/heaterss.png" alt="Heaters Vintage drop storefront preview" loading="lazy" />
+                <div class="projects-page__preview-overlay">
+                  <span class="projects-page__inspect-pill">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                    Inspect Storefront
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="projects-page__body">
+              <div class="projects-page__meta">
+                <span class="projects-page__category">Store Redesign</span>
+                <span class="projects-page__client-type">Curated Vintage Apparel</span>
+              </div>
+
+              <div class="projects-page__title-row">
+                <div class="projects-page__text">
+                  <h2 class="projects-page__project-title">Heaters Vintage</h2>
+                  <p class="projects-page__description">
+                    Streamlined vintage streetwear &amp; surfwear storefront ("Vintage Drop Is Live") built to handle high-SKU 1-of-1 drops with fast collection loading and clean mobile UX.
+                  </p>
+                </div>
+                <button type="button" class="projects-page__action js-open-project" aria-label="Open Heaters Vintage case study">
+                  <img src="./assets/logos/down_left_arrow.svg" alt="" width="18" height="18" />
+                </button>
+              </div>
+
+              <div class="projects-page__card-tabs" role="tablist" aria-label="Heaters Vintage details">
+                <button type="button" class="card-tab is-active" data-card-tab="overview">Overview</button>
+                <button type="button" class="card-tab" data-card-tab="features">Site Features</button>
+                <button type="button" class="card-tab" data-card-tab="impact">Deliverables</button>
+              </div>
+
+              <div class="projects-page__card-panels">
+                <div class="card-tab-panel is-active" data-card-panel="overview">
+                  <div class="card-detail-grid">
+                    <div class="card-detail-stat">
+                      <strong>Drop-Ready UX</strong>
+                      <span>High-velocity 1-of-1 catalog</span>
+                    </div>
+                    <div class="card-detail-stat">
+                      <strong>Free Ship $20+</strong>
+                      <span>Sticky promo announcement</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-tab-panel" data-card-panel="features">
+                  <ul class="card-detail-list">
+                    <li>Tri-panel flat-lay editorial drop hero with instant Shop CTA</li>
+                    <li>Fast-filtering collection grid for unique vintage pieces</li>
+                    <li>Progressive image lazy-loading for heavy drop lookbooks</li>
+                  </ul>
+                </div>
+                <div class="card-tab-panel" data-card-panel="impact">
+                  <ul class="card-detail-list">
+                    <li>Faster collection browsing during live weekly vintage drops</li>
+                    <li>Custom wordmark header with wishlist &amp; hanger rack icons</li>
+                    <li>Conversion-first mobile product cards</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="projects-page__tags">
+                <span>Shopify Custom Theme</span>
+                <span>Catalog Optimization</span>
+                <span>Drop UX</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Bottom CTA Strip -->
+        <div class="projects-cta-banner" data-gsap-reveal>
+          <div class="projects-cta-banner__copy">
+            <span class="projects-cta-banner__eyebrow">Ready to launch?</span>
+            <h2 class="projects-cta-banner__title">Want a custom Shopify build like these?</h2>
+            <p class="projects-cta-banner__desc">Share your store URL or vision and let's engineer a storefront built to convert.</p>
+          </div>
+          <a href="./contact.html" class="work-section_all-btn projects-cta-banner__btn">
+            <span>Start your project</span>
+            <img src="./assets/logos/down_left_arrow.svg" alt="" width="18" height="18" />
+          </a>
+        </div>
+
+       
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= INTERACTIVE CASE STUDY MODAL ================= -->
+  <div class="project-modal" id="js-project-modal" role="dialog" aria-modal="true" aria-labelledby="js-modal-title" aria-hidden="true" data-lenis-prevent>
+    <div class="project-modal__backdrop" id="js-modal-backdrop"></div>
+    <div class="project-modal__dialog">
+      <div class="project-modal__topbar">
+        <div class="project-modal__crumbs">
+          <span class="project-modal__badge" id="js-modal-category">Custom Theme</span>
+          <span class="project-modal__domain" id="js-modal-domain">etoilemilano.com</span>
+        </div>
+
+        <div class="project-modal__controls">
+          <div class="project-modal__viewport-toggle" role="group" aria-label="Preview viewport">
+            <button type="button" class="viewport-btn is-active" data-viewport="desktop">Desktop</button>
+            <button type="button" class="viewport-btn" data-viewport="mobile">Mobile</button>
+          </div>
+          <button type="button" class="project-modal__close" id="js-modal-close" aria-label="Close case study">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="project-modal__body">
+        <div class="project-modal__stage" id="js-modal-stage" data-viewport="desktop">
+          <div class="project-modal__browser">
+            <div class="project-modal__browser-chrome">
+              <span class="projects-page__browser-dots"><i></i><i></i><i></i></span>
+              <span class="project-modal__url-bar" id="js-modal-url">https://etoilemilano.com</span>
+              <span class="project-modal__year" id="js-modal-year">2026</span>
+            </div>
+            <div class="project-modal__screen">
+              <img id="js-modal-img" src="./assets/images/EtoileMilano.png" alt="Storefront preview" />
+            </div>
+          </div>
+        </div>
+
+        <div class="project-modal__details">
+          <div class="project-modal__head">
+            <div>
+              <span class="project-modal__client" id="js-modal-client">Luxury Jewelry</span>
+              <h2 class="project-modal__title" id="js-modal-title">Étoile Milano</h2>
+            </div>
+            <div class="project-modal__kpi-pill" id="js-modal-kpi">
+              <strong id="js-modal-kpi-val">OS 2.0</strong>
+              <span id="js-modal-kpi-lbl">Bespoke Architecture</span>
+            </div>
+          </div>
+
+          <p class="project-modal__summary" id="js-modal-summary"></p>
+
+          <div class="project-modal__inner-tabs" role="tablist">
+            <button type="button" class="modal-tab is-active" data-modal-tab="highlights">Key Features Built</button>
+            <button type="button" class="modal-tab" data-modal-tab="architecture">Technical Stack</button>
+            <button type="button" class="modal-tab" data-modal-tab="outcome">Commercial Impact</button>
+          </div>
+
+          <div class="project-modal__tab-content">
+            <ul class="project-modal__list" id="js-modal-list"></ul>
+            <div class="project-modal__tags" id="js-modal-tags"></div>
+          </div>
+
+          <div class="project-modal__actions">
+            <a href="./contact.html" class="work-section_all-btn project-modal__cta" id="js-modal-contact-link">
+              <span>Build a similar store</span>
+              <img src="./assets/logos/down_left_arrow.svg" alt="" width="16" height="16" />
+            </a>
+            <a href="https://etoilemilano.co/" target="_blank" rel="noopener" class="project-modal__live-link" id="js-modal-live-link">
+              <span>Visit live site</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer__card-wrapper">
+
+        <div class="footer__top-wrapper">
+          <div class="footer__left">
+            <div class="footer__logo">
+              <a href="./index.html" class="footer__logo-link">
+                <img src="./assets/logos/svgviewer-output1.svg" alt="Sahil Kapoor Logo" width="36" height="38" class="footer__logo-img">
+                <span class="footer__logo-text">SAHIL KAPOOR</span>
+              </a>
+            </div>
+            <div class="footer__text">
+              <p>Building clean, modern, and conversion-focused digital experiences that help brands stand out and grow.</p>
+              <span class="footer__availability">
+                <span class="footer__availability-dot"></span>
+                Available for Shopify projects
+              </span>
+              <div>
+                <a href="./contact.html" class="footer__cta-pill">Start a project →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer__socials-column">
+            <strong class="footer__col-title">Connect</strong>
+            <div class="footer__socials-grid">
+              <a href="https://instagram.com" target="_blank" rel="noopener" class="footer__social-card" aria-label="Instagram">
+                <svg class="social-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                <span>Instagram</span>
+              </a>
+              <a href="https://facebook.com" target="_blank" rel="noopener" class="footer__social-card" aria-label="Facebook">
+                <svg class="social-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3.8l.2-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                <span>Facebook</span>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener" class="footer__social-card" aria-label="LinkedIn">
+                <svg class="social-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://upwork.com" target="_blank" rel="noopener" class="footer__social-card" aria-label="Upwork">
+                <svg class="social-svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/></svg>
+                <span>Upwork</span>
+              </a>
+              <a href="mailto:kapoorsahil787@gmail.com" class="footer__social-card footer__social-card--email" aria-label="Email">
+                <svg class="social-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer__right">
+            <nav class="footer__pages-menu" aria-label="Footer">
+              <strong>Pages</strong>
+              <ul class="footer__menu">
+                <li class="footer__menu-item"><a href="./index.html" class="footer__menu-link">Home</a></li>
+                <li class="footer__menu-item"><a href="./about.html" class="footer__menu-link">About</a></li>
+                <li class="footer__menu-item"><a href="./index.html#process" class="footer__menu-link">Process</a></li>
+                <li class="footer__menu-item"><a href="./projects.html" class="footer__menu-link">Projects</a></li>
+                <li class="footer__menu-item"><a href="./index.html#faq" class="footer__menu-link">FAQs</a></li>
+                <li class="footer__menu-item"><a href="./contact.html" class="footer__menu-link">Contact</a></li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+
+        <div class="footer__bottom-wrapper">
+          <p class="footer__copyright">© 2026 Sahil Kapoor. All rights reserved.</p>
+          <div class="footer__bottom-right">
+            <p class="footer__credit">Designed &amp; built by Sahil Kapoor.</p>
+            <button type="button" class="footer__back-to-top" id="js-back-to-top" aria-label="Back to top">
+              Back to top
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP + ScrollTrigger + Lenis + Three.js + Main JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+
+</html>
