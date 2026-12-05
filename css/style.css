@@ -5848,7 +5848,7 @@ body > footer {
 
 .project-modal__inner-tabs {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   /* gap: 6px; */
   padding: 4px;
   background: #f2f3f6;
