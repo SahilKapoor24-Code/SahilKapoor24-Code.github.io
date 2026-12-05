@@ -7168,4 +7168,10 @@ body > footer {
   .footer__bottom-wrapper {
     padding: 18px 20px;
   }
+  .footer__menu{
+    flex-direction: unset !important;
+  }
+  .footer__menu-link{
+    font-size: 10px !important;
+  }
 }
