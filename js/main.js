@@ -1791,15 +1791,12 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   })();
 
-  // 21. CONTACT PAGE — FORM VALIDATION, SCOPE PILLS, REAL SUBMISSION & 3D TILT
+  // 21. CONTACT PAGE — FORM VALIDATION, SCOPE PILLS, WEB3FORMS SUBMISSION & 3D TILT
   (() => {
     const form = document.getElementById('js-contact-form');
     if (!form) return;
 
-    // 1. Optional Web3Forms key (instant free key at https://web3forms.com — works on localhost & live)
-    const WEB3FORMS_ACCESS_KEY = '';
-    // 2. FormSubmit recipient email (requires http:// or https:// + one-time email activation)
-    const CONTACT_RECIPIENT_EMAIL = 'kapoorsahil787@gmail.com';
+    const WEB3FORMS_ACCESS_KEY = '7963fa9b-007d-4b4e-9cf2-d359bc59329a';
 
     const scopePills = Array.from(document.querySelectorAll('.contact-scope-pill'));
     const scopeInput = document.getElementById('js-scope-input');
@@ -1960,57 +1957,19 @@ document.addEventListener('DOMContentLoaded', () => {
         if (phoneInput) phoneInput.placeholder = '+1 (555) 234-5678';
       };
 
-      if (!WEB3FORMS_ACCESS_KEY && window.location.protocol === 'file:') {
-        if (submitBtn) submitBtn.disabled = false;
-        if (btnLabel) btnLabel.textContent = originalBtnText;
-        showFeedback(
-          'error',
-          'You opened this page as a local file (file://). Run it via Live Server / http://localhost or deploy it so emails can be delivered to kapoorsahil787@gmail.com.'
-        );
-        return;
-      }
-
       try {
-        if (WEB3FORMS_ACCESS_KEY) {
-          const w3Response = await fetch('https://api.web3forms.com/submit', {
-            method: 'POST',
-            headers: {
-              'Content-Type': 'application/json',
-              Accept: 'application/json'
-            },
-            body: JSON.stringify({
-              access_key: WEB3FORMS_ACCESS_KEY,
-              subject: `New Portfolio Inquiry: ${scopeVal} (${nameVal})`,
-              from_name: nameVal,
-              replyto: emailVal,
-              name: nameVal,
-              email: emailVal,
-              country: countryVal,
-              phone: phoneVal,
-              project_focus: scopeVal,
-              message: msgVal || 'No additional brief provided.'
-            })
-          });
-          const w3Result = await w3Response.json().catch(() => ({}));
-          if (!w3Response.ok || !w3Result.success) {
-            throw new Error(w3Result.message || 'Could not send right now. Please try again.');
-          }
-          resetContactForm();
-          showFeedback('success', '✓ Your message has been sent. I’ll reply within 24 hours.');
-          return;
-        }
-
-        const response = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(CONTACT_RECIPIENT_EMAIL)}`, {
+        const w3Response = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
             Accept: 'application/json'
           },
           body: JSON.stringify({
-            _subject: `New Portfolio Inquiry: ${scopeVal} (${nameVal})`,
-            _captcha: 'false',
-            _template: 'table',
-            _replyto: emailVal,
+            access_key: WEB3FORMS_ACCESS_KEY,
+            subject: `New Portfolio Inquiry: ${scopeVal} (${nameVal})`,
+            from_name: nameVal,
+            replyto: emailVal,
+            botcheck: false,
             name: nameVal,
             email: emailVal,
             country: countryVal,
@@ -2020,34 +1979,9 @@ document.addEventListener('DOMContentLoaded', () => {
           })
         });
 
-        const result = await response.json().catch(() => ({}));
-        const isOk = response.ok && (result.success === true || result.success === 'true');
-
-        if (!isOk) {
-          const msg = result.message || 'Could not send right now. Please try again in a moment.';
-          if (/activat/i.test(msg)) {
-            if (feedbackEl) {
-              feedbackEl.classList.remove('is-success', 'is-error');
-              feedbackEl.classList.add('is-error');
-              feedbackEl.innerHTML = `
-                <span>
-                  FormSubmit needs a one-time activation: check <strong>kapoorsahil787@gmail.com</strong> (including Spam) or
-                  <button type="button" id="js-force-activate" style="text-decoration:underline;background:none;border:none;color:inherit;font-weight:700;cursor:pointer;padding:0;">click here to send activation link</button>.
-                </span>
-              `;
-              feedbackEl.hidden = false;
-              const actBtn = document.getElementById('js-force-activate');
-              if (actBtn) {
-                actBtn.addEventListener('click', () => {
-                  form.target = '_blank';
-                  form.submit();
-                  form.removeAttribute('target');
-                });
-              }
-            }
-            return;
-          }
-          throw new Error(msg);
+        const w3Result = await w3Response.json().catch(() => ({}));
+        if (!w3Response.ok || !w3Result.success) {
+          throw new Error(w3Result.message || 'Could not send right now. Please try again.');
         }
 
         resetContactForm();
