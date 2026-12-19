@@ -1945,7 +1945,11 @@ document.addEventListener('DOMContentLoaded', () => {
         feedbackEl.textContent = text;
         feedbackEl.hidden = false;
         if (window.gsap && !prefersReducedMotion) {
-          gsap.fromTo(feedbackEl, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.35, ease: 'power2.out' });
+          gsap.fromTo(
+            feedbackEl,
+            { opacity: 0, y: 8 },
+            { opacity: 1, y: 0, duration: 0.35, ease: 'power2.out', clearProps: 'opacity,transform' }
+          );
         }
       };
 
@@ -1957,26 +1961,33 @@ document.addEventListener('DOMContentLoaded', () => {
         if (phoneInput) phoneInput.placeholder = '+1 (555) 234-5678';
       };
 
+      const botcheckEl = form.querySelector('input[name="botcheck"]');
+      if (botcheckEl && botcheckEl.checked) {
+        if (submitBtn) submitBtn.disabled = false;
+        if (btnLabel) btnLabel.textContent = originalBtnText;
+        return;
+      }
+
       try {
+        const formData = new FormData();
+        const stamp = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+        formData.append('access_key', WEB3FORMS_ACCESS_KEY);
+        formData.append('subject', `New Portfolio Inquiry: ${scopeVal} — ${nameVal} (${stamp})`);
+        formData.append('from_name', nameVal);
+        formData.append('replyto', emailVal);
+        formData.append('name', nameVal);
+        formData.append('email', emailVal);
+        formData.append('country', countryVal);
+        formData.append('phone', phoneVal);
+        formData.append('project_focus', scopeVal);
+        formData.append('message', msgVal || 'No additional brief provided.');
+
         const w3Response = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
           headers: {
-            'Content-Type': 'application/json',
             Accept: 'application/json'
           },
-          body: JSON.stringify({
-            access_key: WEB3FORMS_ACCESS_KEY,
-            subject: `New Portfolio Inquiry: ${scopeVal} (${nameVal})`,
-            from_name: nameVal,
-            replyto: emailVal,
-            botcheck: false,
-            name: nameVal,
-            email: emailVal,
-            country: countryVal,
-            phone: phoneVal,
-            project_focus: scopeVal,
-            message: msgVal || 'No additional brief provided.'
-          })
+          body: formData
         });
 
         const w3Result = await w3Response.json().catch(() => ({}));
